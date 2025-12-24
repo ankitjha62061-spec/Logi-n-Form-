@@ -1,0 +1,37 @@
+# Simple Login Form
+
+A **simple responsive Login Form** built using **HTML, CSS, and JavaScript** with client-side validation to show error messages when fields are empty.
+
+---
+
+## 🔐 Description
+
+This project is a **Login Form** that allows users to enter a **Username, Email, and Password**. The form checks whether the fields are empty before allowing login and provides real-time feedback with error messages.
+
+When all fields are filled, the form shows a **success alert** and clears the inputs.
+
+---
+
+## ✅ Features
+
+- 🎨 Clean and modern design  
+- 📱 Centered, responsive layout  
+- ⚠️ Shows error messages if:
+  - Username is empty  
+  - Email is empty  
+  - Password is empty  
+- 🧠 Form validation using JavaScript  
+- 🔔 Success alert when login is successful  
+- 🧹 Automatically clears form after successful login  
+
+---
+
+## 🛠️ Technologies Used
+
+- **HTML** – structure of the form  
+- **CSS** – styling, layout, gradients, and responsive design  
+- **JavaScript** – input validation, button click events, and error handling  
+
+---
+
+

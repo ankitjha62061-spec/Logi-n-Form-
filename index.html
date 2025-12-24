@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    <form id="loginForm" class="card">
+      <h2>Login</h2>
+
+      <div class="field">
+        <input type="text" id="username" placeholder="Username">
+        <small class="error" id="userError"></small>
+      </div>
+
+      <div class="field">
+        <input type="email" id="email" placeholder="Email">
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="field">
+        <input type="password" id="password" placeholder="Password">
+        <small class="error" id="passError"></small>
+      </div>
+
+      <button type="button" id="loginBtn">Login</button>
+
+      <p class="signup">Don't have an account? <a href="#">Signup</a></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
